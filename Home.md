@@ -195,14 +195,28 @@ Suggested REST URL: /projects
 
 ## Build the UI
  
-  - On the terminal, change directory to /import-core/import-ui/src/main/webapp.
-  - Run 'grunt build'.
+```
+cd import-core/import-ui/src/main/webapp
+npm install --dev
+grunt build
+```
  
 ## Create jar File
  
-  - On the terminal, change directory to import-core.
-  - Run 'mvn clean install'. A jar file will be created in import-core/import-ui/target.
-      
+ ```
+cd import-core/
+mvn clean install
+```
+
+##  Run Jar File
+
+```
+cd /import-core\import-ui\target
+java import-ui-0.0.6-SNAPSHOT.jar &
+```
+
+Then go to the initial page of the app: http://localhost:8080/importer/. 
+     
 # Installation 
   We have provided a script for running the jar file in linux. Please check import-core/import-ui/scripts/import-tool.sh. Modify the file to suit your environment.
  
